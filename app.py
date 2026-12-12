@@ -1,4 +1,6 @@
+
 #dynamic routes and url parameters
+
 
 from flask import Flask
 
@@ -18,3 +20,7 @@ def students(name,course):
 
 if __name__=="__main__":
     app.run(debug=True)
+
+
+
+
