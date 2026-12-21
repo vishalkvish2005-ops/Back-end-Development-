@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+</head>
+<body>
+    {% if in_login %}
+    <h1>Welcome to login ! </h1>
+    {% else %}
+    <h1>please login again !</h1>
+    {% endif %}
+
+    {% if marks >=90 %}
+    <h1>pass with Grade "A" </h1>
+    {% elif marks >=80 %}
+    <h1>pass with Grade "B"</h1>
+    {% else %}
+    <h1>fail with Grade "D"</h1>
+
+    {% endif %}
+   
+</body>
+</html>
